@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="db3292ed-e08c-452d-ba8b-62afb424fdcd" name="更改" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Python Script" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;210825125-spec&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "git@github.com:210825125-spec/task1-publichealth.git",
+    "accountId": "f1fe9a63-2a2b-466b-a8da-5ce4e0511fbb"
+  }
+}]]></component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 1
+}</component>
+  <component name="ProjectId" id="36c6BcgRD0EASRs8qZWqjS3RFLC" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="2" id="Add" />
+  </component>
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Python 测试.Python 测试 (test_cli_smoke.py 内).executor": "Run",
+    "Python 测试.Python 测试 (test_data_access.py 内).executor": "Run",
+    "Python 测试.Python 测试 (test_db_access.py 内).executor": "Run",
+    "Python 测试.Python 测试 (test_filtering.py 内).executor": "Run",
+    "Python 测试.Python 测试 (test_summaries.py 内).executor": "Run",
+    "Python 测试.pytest (test_algorithms.py 内).executor": "Run",
+    "Python 测试.pytest (test_charts.py 内).executor": "Run",
+    "Python 测试.pytest (test_cleaning.py 内).executor": "Run",
+    "Python 测试.pytest (test_cli_smoke.py 内).executor": "Run",
+    "Python 测试.pytest (test_data_access.py 内).executor": "Run",
+    "Python 测试.pytest (test_db_access.py 内).executor": "Run",
+    "Python 测试.pytest (test_export_utils.py 内).executor": "Run",
+    "Python 测试.pytest (test_filtering.py 内).executor": "Run",
+    "Python 测试.pytest (test_graph_structure.py 内).executor": "Run",
+    "Python 测试.pytest (test_logging_utils.py 内).executor": "Run",
+    "Python 测试.pytest (test_summaries.py 内).executor": "Run",
+    "Python.algorithms.executor": "Run",
+    "Python.cli.executor": "Run",
+    "Python.data_access.executor": "Run",
+    "Python.graph_structure.executor": "Run",
+    "Python.main.executor": "Run",
+    "Python.test_algorithms.executor": "Run",
+    "Python.test_cli_smoke.executor": "Run",
+    "Python.test_data_access.executor": "Run",
+    "Python.test_db_access.executor": "Debug",
+    "Python.test_graph_structure.executor": "Run",
+    "Python.test_summaries.executor": "Run",
+    "Python.transactions.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
+    "git-widget-placeholder": "main",
+    "last_opened_file_path": "C:/Users/Lenovo/PycharmProjects/task1_PublicHealth",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "settings.editor.selected.configurable": "project.propVCSSupport.DirectoryMappings",
+    "vue.rearranger.settings.migration": "true"
+  }
+}]]></component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-js-predefined-d6986cc7102b-3aa1da707db6-JavaScript-PY-252.27397.106" />
+        <option value="bundled-python-sdk-4e2b1448bda8-9a97661f3031-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-252.27397.106" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="默认任务">
+      <changelist id="db3292ed-e08c-452d-ba8b-62afb424fdcd" name="更改" comment="" />
+      <created>1765293377232</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1765293377232</updated>
+      <workItem from="1765293378428" duration="427000" />
+      <workItem from="1765303288249" duration="12203000" />
+      <workItem from="1765370833240" duration="8339000" />
+      <workItem from="1765397820169" duration="6985000" />
+      <workItem from="1765404857815" duration="8963000" />
+      <workItem from="1765480421096" duration="2412000" />
+      <workItem from="1765486863702" duration="2064000" />
+      <workItem from="1765564439012" duration="7193000" />
+      <workItem from="1765571687578" duration="688000" />
+      <workItem from="1765572390245" duration="577000" />
+      <workItem from="1765573257136" duration="667000" />
+      <workItem from="1765574056725" duration="2837000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="com.intellij.coverage.CoverageDataManagerImpl">
+    <SUITE FILE_PATH="coverage/PublicHealth_Assignment$test_graph_structure.coverage" NAME="test_graph_structure 覆盖结果" MODIFIED="1765326234627" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/task2_Supermarket/tests" />
+    <SUITE FILE_PATH="coverage/Assignment$pytest__test_export_utils_py__.coverage" NAME="pytest (test_export_utils.py 内) 覆盖结果" MODIFIED="1765569837634" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/PublicHealth_Assignment$pytest__test_graph_structure_py__.coverage" NAME="pytest (test_graph_structure.py 内) 覆盖结果" MODIFIED="1765380059108" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/PublicHealth_Assignment$algorithms.coverage" NAME="algorithms 覆盖结果" MODIFIED="1765326440099" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/task2_Supermarket/src" />
+    <SUITE FILE_PATH="coverage/Assignment$pytest__test_cli_smoke_py__.coverage" NAME="pytest (test_cli_smoke.py 内) 覆盖结果" MODIFIED="1765571060765" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/PublicHealth_Assignment$.coverage" NAME=" 覆盖结果" MODIFIED="1765377907791" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/PublicHealth_Assignment$cli.coverage" NAME="cli 覆盖结果" MODIFIED="1765412354489" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/task1_dashboard/src" />
+    <SUITE FILE_PATH="coverage/Assignment$pytest__test_filtering_py__.coverage" NAME="pytest (test_filtering.py 内) 覆盖结果" MODIFIED="1765568507400" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/Assignment$pytest__test_cleaning_py__.coverage" NAME="pytest (test_cleaning.py 内) 覆盖结果" MODIFIED="1765569702121" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/Assignment$main.coverage" NAME="main 覆盖结果" MODIFIED="1765576657595" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/Assignment$pytest__test_logging_utils_py__.coverage" NAME="pytest (test_logging_utils.py 内) 覆盖结果" MODIFIED="1765576663772" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/PublicHealth_Assignment$data_access.coverage" NAME="data_access 覆盖结果" MODIFIED="1765398619927" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/task1_dashboard/src" />
+    <SUITE FILE_PATH="coverage/PublicHealth_Assignment$pytest__test_db_access_py__.coverage" NAME="pytest (test_db_access.py 内) 覆盖结果" MODIFIED="1765379798908" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/Assignment$pytest__test_summaries_py__.coverage" NAME="pytest (test_summaries.py 内) 覆盖结果" MODIFIED="1765574366901" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/PublicHealth_Assignment$test_cli_smoke.coverage" NAME="test_cli_smoke 覆盖结果" MODIFIED="1765377266952" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/task1_dashboard/tests" />
+    <SUITE FILE_PATH="coverage/PublicHealth_Assignment$test_db_access.coverage" NAME="test_db_access 覆盖结果" MODIFIED="1765377566789" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/task1_dashboard/tests" />
+    <SUITE FILE_PATH="coverage/PublicHealth_Assignment$pytest__test_summaries_py__.coverage" NAME="pytest (test_summaries.py 内) 覆盖结果" MODIFIED="1765379763337" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/PublicHealth_Assignment$pytest__test_data_access_py__.coverage" NAME="pytest (test_data_access.py 内) 覆盖结果" MODIFIED="1765398066702" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/Assignment$pytest__test_data_access_py__.coverage" NAME="pytest (test_data_access.py 内) 覆盖结果" MODIFIED="1765576668363" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/PublicHealth_Assignment$main.coverage" NAME="main 覆盖结果" MODIFIED="1765485740675" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/task1_dashboard" />
+    <SUITE FILE_PATH="coverage/PublicHealth_Assignment$transactions.coverage" NAME="transactions 覆盖结果" MODIFIED="1765326434679" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/task2_Supermarket/src" />
+    <SUITE FILE_PATH="coverage/Assignment$pytest__test_db_access_py__.coverage" NAME="pytest (test_db_access.py 内) 覆盖结果" MODIFIED="1765568670747" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/PublicHealth_Assignment$pytest__test_algorithms_py__.coverage" NAME="pytest (test_algorithms.py 内) 覆盖结果" MODIFIED="1765380055922" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/PublicHealth_Assignment$pytest__test_cli_smoke_py__.coverage" NAME="pytest (test_cli_smoke.py 内) 覆盖结果" MODIFIED="1765378332648" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/PublicHealth_Assignment$test_algorithms.coverage" NAME="test_algorithms 覆盖结果" MODIFIED="1765326231281" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/task2_Supermarket/tests" />
+    <SUITE FILE_PATH="coverage/PublicHealth_Assignment$pytest__test_filtering_py__.coverage" NAME="pytest (test_filtering.py 内) 覆盖结果" MODIFIED="1765379719147" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/PublicHealth_Assignment$graph_structure.coverage" NAME="graph_structure 覆盖结果" MODIFIED="1765326429691" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/task2_Supermarket/src" />
+    <SUITE FILE_PATH="coverage/PublicHealth_Assignment$test_data_access.coverage" NAME="test_data_access 覆盖结果" MODIFIED="1765325996340" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/task1_dashboard/tests" />
+    <SUITE FILE_PATH="coverage/Assignment$cli.coverage" NAME="cli 覆盖结果" MODIFIED="1765567378044" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/task1_dashboard/src" />
+    <SUITE FILE_PATH="coverage/Assignment$pytest__test_charts_py__.coverage" NAME="pytest (test_charts.py 内) 覆盖结果" MODIFIED="1765574258393" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/PublicHealth_Assignment$test_summaries.coverage" NAME="test_summaries 覆盖结果" MODIFIED="1765324685435" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/task1_dashboard/tests" />
+  </component>
+</project>
